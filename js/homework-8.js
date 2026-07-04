@@ -25,7 +25,6 @@ const car = {
 // 3. создать свойство и присвоить значение (объект)
 car["carOwner"] = person; 
 console.log(car);
-console.log(car.d);
 
 // 4. добавить свойство новое, если не то игнор.
 const addMaxSpeedPropAndValue = (obj) => {
