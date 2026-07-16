@@ -11,12 +11,12 @@ console.log(books.includes("Великий Гэтсби"));
 console.log(books.includes("Гарри Поттер"));
 
 // 4. Перевернуть (создать свою функцию)
-function reverse(array) {
+function reverseArray(array) {
   return array.reverse();
 }
 
-console.log(reverse(books));
-console.log(reverse(numbers));
+console.log(reverseArray(books));
+console.log(reverseArray(numbers));
 
 // 7. Вывод почты с '.com'
 console.log(userComments.filter(com => com.email.includes(".com")));
