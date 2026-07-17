@@ -15,7 +15,7 @@ function renderCards(num) {
 
   for (let i = 0; i < num; i++) {
     const productClone = productTemplate.content.cloneNode(true);
-    productClone.querySelector(".product__image").src = products[i].image;
+    productClone.querySelector(".product__image").src = `img/${products[i].image}.png`;
     productClone.querySelector(".product__info").textContent = products[i].info;
     productClone.querySelector(".product__description p").textContent = products[i].description;
 
@@ -27,7 +27,7 @@ function renderCards(num) {
       compoundList.appendChild(li);
     });
 
-    productClone.querySelector(".product__price span").textContent = products[i].price;
+    productClone.querySelector(".product__price span").innerHTML = `${products[i].price} &#8381`;
     productList.appendChild(productClone);
   }
 };
