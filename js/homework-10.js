@@ -21,9 +21,9 @@ function renderCards(num) {
 
     const compoundList = productClone.querySelector(".product__compound-list");
 
-    products[i].compound.forEach(c => {
+    products[i].compound.forEach(item => {
       const li = document.createElement('li');
-      li.textContent = c;
+      li.textContent = item;
       compoundList.appendChild(li);
     });
 

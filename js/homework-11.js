@@ -1,9 +1,9 @@
 const email = document.querySelector("#email_form");
 email.addEventListener('submit', (event) => {
   event.preventDefault();
+
   const form = event.target;
-  const formData = new FormData(form);
-  const data = Object.fromEntries(formData.entries());
+  const data = getObjectFromForm(form)
   console.log(data);
 });
 
@@ -25,13 +25,14 @@ modalBtn.addEventListener('click', (event) => {
   if (modalForm.checkValidity()) {
     const password = document.getElementById('password').value;
     const checkPassword = document.getElementById('check-password').value;
-    if (password !== checkPassword){
+    if (password !== checkPassword) {
       alert("Пароли не совпадают");
       return;
     }
-    const formData = new FormData(modalForm);
-    const data = Object.fromEntries(formData.entries());
-    const user = {...data, createdOn: new Date() };
+    
+    const data = getObjectFromForm(modalForm);
+
+    const user = { ...data, createdOn: new Date() };
     console.log(user);
 
     modal.classList.remove("modal-showed");
@@ -46,3 +47,9 @@ closeModalForm.addEventListener('click', () => {
   modal.classList.remove("modal-showed");
   overlay.classList.remove("overlay-showed");
 });
+
+function getObjectFromForm(form) {
+  const formData = new FormData(form);
+  const data = Object.fromEntries(formData.entries());
+  return data;
+}
