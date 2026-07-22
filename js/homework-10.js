@@ -3,7 +3,7 @@ import { products } from './product-cards.js';
 showCards();
 
 function showCards() {
-  const numCards = prompt("Сколько карточек вывести?", 1);
+  const numCards = prompt("Сколько карточек вывести?", 5);
   if (!Number(numCards) || numCards < 1 || numCards > 5) alert("некорректные данные");
   else renderCards(numCards);
 }
