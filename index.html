@@ -22,6 +22,7 @@
   <button class="open-google-button">Открыть гугл</button>
   <button class="display-message-button">Показать сообщение</button>
   <button class="toggle-color-button">Переключить цвет</button>
+  <button class="registration-button">Регистрация</button>
 
   <ul class="products"></ul>
 
@@ -46,11 +47,71 @@
     </li>
   </template>
 
+  <footer>
+    <div class="container">
+      <div class="about">
+        <div class="about__description">
+          <span class="about__description-title">Product Cards</span>
+          <span class="about__description-info">У нас самые лучшие продукты для кожи!</span>
+          <div class="about__logo">
+            <img src="img/icons/icon_tg.svg" alt="Telegram">
+            <img src="img/icons/icon_vk.svg" alt="Telegram">
+          </div>
+        </div>
+        <div class="about__subscribe">
+          <form id="email_form" action="">
+            <label for="email" class="about__subscribe-title">Подпишись на наши акции:</label>
+            <div class="about__input-wrapper">
+              <input name="email" type="email" class="about__subscribe-input" maxlength="35"
+                placeholder="Введите Email...">
+              <button type="submit" class="about__subscribe-btn">Подписаться</button>
+              <div class="about__subscribe-line"></div>
+            </div>
+          </form>
+        </div>
+        <nav class="about__menu">
+          <span>Быстрые ссылки</span>
+          <a href="">Главная</a>
+          <a href="">Магазин</a>
+          <a href="">Контакты</a>
+        </nav>
+      </div>
+      <div class="about__link">
+        <div class="about__link-line"></div>
+        <span class="about__link-text">www.product-cards.com©all right reserve</span>
+      </div>
+    </div>
+  </footer>
+
+
+  <form id="modal-form" action="">
+    <div id="modal" class="modal">
+      <div class="close">✕</div>
+      <h2>Регистрация</h2>
+      <label for="first-name">Имя</label>
+      <input id="first-name" placeholder="Введите имя" name="first-name" type="text" required>
+      <label for="last-name">Фамилия</label>
+      <input id="last-name" placeholder="Введите фамилию" name="last-name" type="text" required>
+      <label for="birthday">Дата рождения</label>
+      <input id="birthday" placeholder="Выберите дату рождения" name="birthday" type="date" required>
+      <label for="login">Логин</label>
+      <input id="login" placeholder="Введите логин" name="login" type="text" required>
+      <label for="password">Пароль</label>
+      <input id="password" placeholder="Введите пароль" name="password" type="password" required>
+      <label for="check-password">Подтверждение пароля</label>
+      <input id="check-password" placeholder="Подтвердите пароль" name="check-password" type="password" required>
+      <button id="modal-btn" type="submit">Регистрация</button>
+    </div>
+  </form>
+  <div class="overlay" id="overlay"></div>
+
+
   <script src="js/main.js"></script>
   <script src="js/homework-7.js"></script>
   <script src="js/homework-8.js"></script>
   <script src="js/homework-9.js" type="module"></script>
   <script src="js/homework-10.js" type="module"></script>
+  <script src="js/homework-11.js"></script>
 </body>
 
 </html>

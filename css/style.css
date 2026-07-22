@@ -85,3 +85,167 @@ body {
 .toggle-color-button.active {
   background-color: darkgreen;
 }
+
+footer {
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  background-color: #3A3A3A;
+  width: 1728px;
+  height: 477px;
+}
+
+.about {
+  display: flex;
+  justify-content: center;
+  padding-top: 85px;
+  gap: 250px;
+}
+
+.about__description-title,
+.about__description-info,
+.about__description-logo {
+  display: block;
+}
+
+.about__description-title {
+  margin-bottom: 16px;
+  color: white;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.about__description-info {
+  margin-bottom: 42px;
+  color: white;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.about__menu span,
+.about__menu a {
+  display: block;
+  margin-bottom: 17px;
+  color: white;
+}
+
+.about__menu span {
+  font-weight: 500;
+  font-size: 20px;
+}
+
+.about__menu a {
+  text-decoration: none;
+}
+
+.about__link {
+  margin-top: 160px;
+  text-align: center;
+}
+
+.about__link-text {
+  display: block;
+  color: white;
+}
+
+.about__link-line {
+  margin: 0 auto;
+  margin-bottom: 33px;
+  width: 66px;
+  border: 1px solid white;
+}
+
+.about__subscribe {
+  text-align: center;
+  width: 477px;
+  margin-left: -200px;
+}
+
+.about__subscribe-title {
+  display: block;
+  color: white;
+  font-size: 24px;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+.about__input-wrapper {
+  position: absolute;
+}
+
+.about__subscribe-input {
+  width: 477px;
+  height: 61px;
+  border-radius: 10px;
+  padding: 0 0 0 20px;
+  font-size: 15px;
+}
+
+.about__subscribe-btn {
+  position: relative;
+  z-index: 10;
+  display: inline-block;
+  right: 130px;
+  background-color: white;
+  border: white 1px;
+  font-size: 18px;
+  font-weight: 500;
+  padding: 0;
+}
+
+.about__subscribe-line {
+  position: relative;
+  height: 20px;
+  width: 1px;
+  left: 330px;
+  bottom: 42px;
+  background-color: black;
+}
+
+.about__logo {
+  display: flex;
+  gap: 30px;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  background-color: #3A3A3A;
+  padding: 10px;
+}
+
+.overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 9;
+}
+
+.modal-showed {
+  display: block;
+}
+
+.overlay-showed {
+  display: block;
+}
+
+.modal input,
+.modal button {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.close {
+  cursor: pointer;
+  max-width: 20px;
+}
