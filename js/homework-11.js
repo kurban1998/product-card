@@ -1,3 +1,9 @@
+function getObjectFromForm(form) {
+  const formData = new FormData(form);
+  const data = Object.fromEntries(formData.entries());
+  return data;
+}
+
 const email = document.querySelector("#email_form");
 email.addEventListener('submit', (event) => {
   event.preventDefault();
@@ -48,8 +54,3 @@ closeModalForm.addEventListener('click', () => {
   overlay.classList.remove("overlay-showed");
 });
 
-function getObjectFromForm(form) {
-  const formData = new FormData(form);
-  const data = Object.fromEntries(formData.entries());
-  return data;
-}
